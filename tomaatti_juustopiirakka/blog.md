@@ -2,7 +2,7 @@
 title: Tomaatti-juustopiirakka
 description: Viisi ainesta ja uuni hoitaa loput
 categories: Arkiruoka, Leivonta
-publishDate: 2026-12-29
+publishDate: 2026-10-09
 published: yes
 ---
 
