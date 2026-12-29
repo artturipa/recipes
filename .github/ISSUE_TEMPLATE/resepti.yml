@@ -1,0 +1,73 @@
+name: Uusi resepti
+description: Täytä lomake, niin resepti julkaistaan sivustolla automaattisesti.
+title: "Resepti: "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Nimi
+      placeholder: Pestoisa savulohipasta
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Kuvaus
+      description: Yksi lause, joka näkyy etusivun kortissa.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategoria
+      options:
+        - Arkiruoka
+        - Välipala
+        - Leivonta
+        - Jälkiruoka
+        - Viini-illallinen
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: ingredients
+    attributes:
+      label: Ainekset
+      description: Yksi aines riville. Luettelomerkit lisätään puolestasi. Väliotsikko päättyy kaksoispisteeseen.
+      placeholder: |
+        400 g pastaa
+        4 rkl pestoa
+        Mausteet:
+        Mustapippuria
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Valmistus
+      description: Yksi vaihe riville. Numerot lisätään puolestasi.
+      placeholder: |
+        Keitä pasta.
+        Sekoita pesto pastaan.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Vinkit
+      description: Vapaaehtoinen.
+  - type: textarea
+    id: photo
+    attributes:
+      label: Kuva
+      description: Vapaaehtoinen. Vedä kuva tähän tai valitse se puhelimesta (JPG, PNG tai WebP). Ilman kuvaa sivusto näyttää piirroksen.
+  - type: dropdown
+    id: publish
+    attributes:
+      label: Julkaisu
+      options:
+        - Julkaise heti
+        - Tallenna luonnoksena
+      default: 0
+    validations:
+      required: true

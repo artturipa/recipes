@@ -1,0 +1,54 @@
+name: Publish recipe from issue
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publish-recipe
+
+jobs:
+  publish:
+    # Anyone can open an issue in a public repository. Only the owner and collaborators may publish.
+    if: >-
+      contains(fromJSON('["OWNER", "COLLABORATOR"]'), github.event.issue.author_association)
+      && contains(github.event.issue.body, '### Ainekset')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - name: Create recipe files
+        id: recipe
+        run: node .github/scripts/issue-to-recipe.mjs
+
+      - name: Commit and push
+        env:
+          SLUG: ${{ steps.recipe.outputs.slug }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$SLUG"
+          git commit -m "Add recipe $SLUG (#$ISSUE)"
+          git push
+
+      - name: Close the issue
+        env:
+          SLUG: ${{ steps.recipe.outputs.slug }}
+          MESSAGE: ${{ steps.recipe.outputs.message }}
+        run: gh issue close "$ISSUE" --comment "$MESSAGE"
+
+      - name: Report failure
+        if: failure()
+        env:
+          MESSAGE: ${{ steps.recipe.outputs.error }}
+        run: gh issue comment "$ISSUE" --body "Reseptiä ei voitu julkaista. ${MESSAGE:-Katso virhe Actions-välilehdeltä.}"
