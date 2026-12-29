@@ -1,7 +1,7 @@
 ---
 title: Kikherneshakshuka
 description: Shakshuka ilman tomaattia, currytahnalla ja kikherneillä
-categories: Arkiruoka
+categories: Arkiruoka, One pot
 publishDate: 2026-01-07
 published: yes
 ---

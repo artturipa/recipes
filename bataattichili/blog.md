@@ -1,7 +1,7 @@
 ---
 title: Bataattichili
 description: Iso padallinen lämmittävää chiliä, uuni hoitaa hommat!
-categories: Arkiruoka
+categories: Arkiruoka, One pot
 publishDate: 2026-07-04
 published: yes
 ---

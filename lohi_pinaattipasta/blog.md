@@ -1,7 +1,7 @@
 ---
 title: Sitruunainen lohi-pinaattipasta
 description: Yhden pannun pikaruoka kahdelle, valmista noin 20 minuutissa
-categories: Arkiruoka
+categories: Arkiruoka, One pot
 publishDate: 2026-07-11
 published: yes
 ---

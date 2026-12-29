@@ -1,7 +1,7 @@
 ---
 title: Parsakaali-pastavuoka
 description: Vihreä juustokastike ja rapea valkosipulileipä päällä
-categories: Arkiruoka
+categories: Arkiruoka, One pot
 publishDate: 2026-12-12
 published: yes
 ---
