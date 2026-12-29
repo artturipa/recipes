@@ -19,7 +19,7 @@ published: yes
 
 1. Taikina pöydälle sulamaan noin tunti ennen kuin alat hommiin.
 2. Uuni lämpenemään 200 asteeseen.
-3. Painele taikina pyöreään piirakkavuokaan (24-28 cm), myös reunoille.
+3. Painele taikina pyöreään piirakkavuokaan (24-28 cm), myös reunoille. **Huom, painele mahdollisimman ohueksi, vaikka vähän yli vuoan reunojen. Paksu pohja jää helposti raa'aksi.**
 4. Pohja uunin alatasolle esipaistumaan 10 minuutiksi.
 5. Sillä välin siivuta juusto (noin 0,5 cm) ja tomaatit. Kirsikkatomaatit vain puoliksi.
 6. Levitä sinappi pohjalle. Huom, dijon on tujua, joten ohut kerros riittää.
